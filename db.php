@@ -3,10 +3,10 @@
  * Database connection configuration (MySQLi).
  */
 
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
-define('DB_PASS', '');
-define('DB_NAME', 'product_db');
+define('DB_HOST', 'sql211.infinityfree.com');
+define('DB_USER', 'if0_43719998');
+define('DB_PASS', 'W2ttWSPzgs');
+define('DB_NAME', 'if0_43719998_product_db');
 
 $conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
